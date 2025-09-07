@@ -4,7 +4,7 @@ import path from "node:path"
 const prisma = new PrismaClient()
 
 const scoutReportCount = await prisma.scoutReport.count()
-for (let i = 0; i<10; i++){
+for (let i = 0; i<scoutReportCount; i++){
     console.log("Doing number " + i)
     const [scoutReport] = await prisma.scoutReport.findMany({
         take: 1,
