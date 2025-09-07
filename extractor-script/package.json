@@ -1,0 +1,12 @@
+{
+  "name": "lovat-archive",
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^5.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "prisma": "^5.6.0",
+    "ts-node": "^10.9.2"
+  }
+}
